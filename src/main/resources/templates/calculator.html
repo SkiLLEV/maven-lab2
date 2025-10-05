@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculator</title>
+</head>
+<body>
+<h1>Calculator</h1>
+<form action="/calculate" method="post">
+    <label>
+        <input type="text" name="expression" placeholder="Enter expression (e.g., 2+2*2)">
+    </label>
+    <button type="submit">Calculate</button>
+</form>
+<p th:text="${result}" th:unless="${result == null}"></p>
+</body>
+</html>
